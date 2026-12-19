@@ -9,6 +9,7 @@ Plantas e mapas de mundos para o jogo HTML5, fabricados no estilo do códice de 
 
 ## Mappae · Mapas
 - `mapa-mundos-001.webp` — novem medalliones, Terra in centro · nove medalhões, Terra no centro
+- `mapa-mundos-002.webp` — novem mundi, Terra in centro, Mars ruber infra ad dexteram, tres operatrices cum globo energiae atemporalis · nove mundos, Terra no centro, Marte vermelho embaixo à direita, três operadoras com a bola de energia atemporal
 
 ## Res · Itens
 - `item-001.webp` — res historiae · item da história
