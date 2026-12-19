@@ -14,6 +14,9 @@ Plantas e mapas de mundos para o jogo HTML5, fabricados no estilo do códice de 
 ## Personae · Personagens
 - `personagem-001.webp` — operatrix princeps corona cum cruce, stella energiae in manu, anulis imperii, fila implexi temporis trahens, quattuor aspectibus ad ludum · operadora principal com coroa com cruz, estrela de energia na mão, anéis de comando, puxando os fios do emaranhado do tempo, em quatro vistas para o jogo
 
+## Creaturae · Criaturas
+- `criatura-001.webp` — bestia composita comitis eius quae mansit, cornibus caeruleis ut radicibus cuniculorum, auribus foliorum, cauda in stella aurea energiae, signis zodiaci in dorso, filis implexi temporis, quattuor aspectibus ad ludum · criatura composta companheira da que ficou, com chifres azuis como raízes de túneis, orelhas de folha, cauda em estrela dourada de energia, signos do zodíaco no dorso, fios do emaranhado do tempo, em quatro vistas para o jogo
+
 ## Res · Itens
 - `item-001.webp` — res historiae · item da história
 
