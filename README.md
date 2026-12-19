@@ -17,6 +17,9 @@ Plantas e mapas de mundos para o jogo HTML5, fabricados no estilo do códice de 
 ## Creaturae · Criaturas
 - `criatura-001.webp` — bestia composita comitis eius quae mansit, cornibus caeruleis ut radicibus cuniculorum, auribus foliorum, cauda in stella aurea energiae, signis zodiaci in dorso, filis implexi temporis, quattuor aspectibus ad ludum · criatura composta companheira da que ficou, com chifres azuis como raízes de túneis, orelhas de folha, cauda em estrela dourada de energia, signos do zodíaco no dorso, fios do emaranhado do tempo, em quatro vistas para o jogo
 
+## Terrena · Terrenos
+- `terreno-001.webp` — exitus cuniculi caeruleo-viridis in vegetationem divitem, ripa fluminis cum filicibus, lapis civitatis medievalis signis zodiaci sculptus, fila implexi temporis · saída de túnel azul-verde em vegetação rica, margem de rio com samambaias, pedra de cidade medieval esculpida com signos do zodíaco, fios do emaranhado do tempo
+
 ## Res · Itens
 - `item-001.webp` — res historiae · item da história
 
