@@ -56,5 +56,7 @@ Plantas e mapas de mundos para o jogo HTML5, fabricados no estilo do códice de 
 
 - `item-004.webp` — tres anuli imperii aurei inter se iuncti, gemma caerulea ovali, gemma rubra Martis, gemma viridi, signis zodiaci in auro sculptis, filis caeruleo-viridibus implexi temporis stellisque caeruleis energiae, figura sola in fundo plano ad ludum secanda · três anéis de comando dourados entrelaçados, gema azul oval, gema vermelha de Marte, gema verde, signos do zodíaco esculpidos no ouro, fios azul-esverdeados do emaranhado do tempo e estrelas azuis de energia, figura isolada em fundo liso para recorte no jogo
 
+- `item-005.webp` — corona aurea principis cum cruce, novem medallionibus cuniculis caeruleo-viridibus iunctis Terra in centro, gemma rubra Martis infra ad dexteram, signis zodiaci in auro sculptis, floribus rubris campaniformibus seminibusque aureis, filis implexi temporis stellisque caeruleis energiae, stella caerulea super crucem, figura sola in fundo plano magenta ad ludum secanda · coroa dourada da principal com cruz, nove medalhões ligados por túneis azul-esverdeados com a Terra no centro, gema vermelha de Marte embaixo à direita, signos do zodíaco esculpidos no ouro, flores vermelhas em sino e sementes douradas, fios do emaranhado do tempo e estrelas azuis de energia, estrela azul sobre a cruz, figura isolada em fundo liso magenta para recorte no jogo
+
 *Novem mundi. Triginta dies. Tres claves. Et una quae mansit.*
 Nove mundos. Trinta dias. Três chaves. E uma que ficou.
