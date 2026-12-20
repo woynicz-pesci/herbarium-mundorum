@@ -6,6 +6,7 @@ Plantas e mapas de mundos para o jogo HTML5, fabricados no estilo do códice de 
 ## Plantae · Plantas
 - `planta-001.webp` — prima planta composita · primeira planta composta
 - `planta-002.webp` — secunda planta composita, radicibus ut cuniculis caeruleis, floribus stellarum caeruleis et seminibus aureis · segunda planta composta, com raízes como túneis azuis, flores de estrelas azuis e sementes douradas
+- `planta-003.webp` — tertia planta composita, caule implexo temporis, floribus rubris campaniformibus, seminario aureo, radicibus novem mundos tenentibus Terra in centro, bulbo rubro Martis, vestigiis animalium eius quae mansit · terceira planta composta, com caule trançado do emaranhado do tempo, flores vermelhas em sino, vagem dourada, raízes segurando os nove mundos com a Terra no centro, bulbo vermelho de Marte e pegadas dos animais da que ficou
 
 ## Mappae · Mapas
 - `mapa-mundos-001.webp` — novem medalliones, Terra in centro · nove medalhões, Terra no centro
