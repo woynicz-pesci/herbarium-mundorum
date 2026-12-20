@@ -29,6 +29,7 @@ Plantas e mapas de mundos para o jogo HTML5, fabricados no estilo do códice de 
 ## Res · Itens
 - `item-001.webp` — res historiae · item da história
 - `item-002.webp` — platforma-planta energiae folio avulso, liber doctoris cum stella caerulea et signis zodiaci, clavis cuniculi novem medallionibus Terra in centro, semen plantae compositae stellis caeruleis · plataforma-planta de energia com folha arrancada, livro do doutor com estrela azul e signos do zodíaco, chave do túnel com nove medalhões e a Terra no centro, semente de planta composta com estrelas azuis
+- `item-003.webp` — res oblonga punctis rubris caeruleisque a tribus operatricibus anulis imperii tenta, filis implexi temporis, globus energiae atemporalis, corona cum cruce gemma Martis, vas pharmacopolae radicibus folioque avulso, semen aureum plantae compositae stellis caeruleis apertum, novem mundi cuniculis caeruleis iuncti Terra in centro, exitus cuniculi in vegetationem divitem, vestigia animalium eius quae mansit · objeto oblongo com pontos vermelhos e azuis segurado por três operadoras com anéis de comando, fios do emaranhado do tempo, bola de energia atemporal, coroa com cruz e gema de Marte, pote de farmácia com raízes e folha arrancada, semente dourada de planta composta aberta com estrelas azuis, nove mundos ligados por túneis azuis com a Terra no centro, saída de túnel em vegetação rica, pegadas dos animais da que ficou
 
 *Novem mundi. Triginta dies. Tres claves. Et una quae mansit.*
 Nove mundos. Trinta dias. Três chaves. E uma que ficou.
