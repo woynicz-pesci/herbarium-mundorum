@@ -11,6 +11,7 @@ Plantas e mapas de mundos para o jogo HTML5, fabricados no estilo do códice de 
 ## Mappae · Mapas
 - `mapa-mundos-001.webp` — novem medalliones, Terra in centro · nove medalhões, Terra no centro
 - `mapa-mundos-002.webp` — novem mundi, Terra in centro, Mars ruber infra ad dexteram, tres operatrices cum globo energiae atemporalis · nove mundos, Terra no centro, Marte vermelho embaixo à direita, três operadoras com a bola de energia atemporal
+- `mapa-mundos-003.webp` — novem medalliones in tribus ordinibus, Terra in centro civitate medievali et flumine, Mars ruber infra ad dexteram, cuniculi caerulei, exitus in vegetationem divitem, operatrix coronata stella energiae in manu, platforma-planta energiae, animalia eius quae mansit, signis zodiaci in margine · nove medalhões em três fileiras, Terra no centro com cidade medieval e rio, Marte vermelho embaixo à direita, túneis azuis, saída em vegetação rica, operadora coroada com estrela de energia na mão, plataforma-planta de energia, animais da que ficou, signos do zodíaco na margem
 
 ## Personae · Personagens
 - `personagem-001.webp` — operatrix princeps corona cum cruce, stella energiae in manu, anulis imperii, fila implexi temporis trahens, quattuor aspectibus ad ludum · operadora principal com coroa com cruz, estrela de energia na mão, anéis de comando, puxando os fios do emaranhado do tempo, em quatro vistas para o jogo
