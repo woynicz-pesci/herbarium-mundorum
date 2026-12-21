@@ -76,6 +76,8 @@ Plantas e mapas de mundos para o jogo HTML5, fabricados no estilo do códice de 
 
 - `terreno-007.webp` — terra aurea agriculturae ad victum eius quae sola in Terra mansit desuper, germinibus viridibus seminibusque aureis aequaliter sparsis, petalis rubris florum campaniformium, filis caeruleo-viridibus implexi temporis stellisque caeruleis energiae per terram textis, punctis rubris Martis, textura desuper repetibilis ad ludum · terra dourada da agricultura de sobrevivência da que ficou sozinha na Terra vista de cima, brotos verdes e sementes douradas espalhados por igual, pétalas vermelhas de flores em sino, fios azul-esverdeados do emaranhado do tempo com estrelas azuis de energia tecidos pela terra, pontos vermelhos de Marte, textura vista de cima repetível para o jogo
 
+- `terreno-008.webp` — aqua profunda caeruleo-viridis cuniculi inter mundos desuper, undis minutis aequaliter sparsis, filis caeruleis implexi temporis stellisque caeruleis energiae per aquam textis, textura desuper repetibilis ad ludum · água profunda azul-esverdeada do túnel entre os mundos vista de cima, ondulações miúdas espalhadas por igual, fios azuis do emaranhado do tempo com estrelas azuis de energia tecidos pela água, textura vista de cima repetível para o jogo
+
 ## Res · Itens
 - `item-001.webp` — res historiae · item da história
 - `item-002.webp` — platforma-planta energiae folio avulso, liber doctoris cum stella caerulea et signis zodiaci, clavis cuniculi novem medallionibus Terra in centro, semen plantae compositae stellis caeruleis · plataforma-planta de energia com folha arrancada, livro do doutor com estrela azul e signos do zodíaco, chave do túnel com nove medalhões e a Terra no centro, semente de planta composta com estrelas azuis
