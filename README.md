@@ -86,6 +86,8 @@ Plantas e mapas de mundos para o jogo HTML5, fabricados no estilo do códice de 
 
 - `terreno-008.webp` — aqua profunda caeruleo-viridis cuniculi inter mundos desuper, vorticibus spiralibus medievalibus aequaliter sparsis, filis aureis caeruleo-viridibusque implexi temporis per aquam textis, stellis caeruleis energiae, textura desuper repetibilis sine via · água profunda azul-esverdeada do túnel entre os mundos vista de cima, vórtices espirais medievais espalhados por igual, fios dourados e azul-esverdeados do emaranhado do tempo tecidos pela água, estrelas azuis de energia, textura vista de cima repetível sem caminho
 
+- `terreno-009.webp` — lapis civitatis medievalis desuper, lapilli rotundi grisei ochracei caeruleo-griseique musco viridi aequaliter sparsis, textura desuper repetibilis sine via · pedra de cidade medieval vista de cima, pedrinhas redondas cinzentas, ocres e azul-acinzentadas com musgo verde espalhado por igual, textura vista de cima repetível sem caminho
+
 ## Res · Itens
 - `item-001.webp` — res historiae · item da história
 - `item-002.webp` — platforma-planta energiae folio avulso, liber doctoris cum stella caerulea et signis zodiaci, clavis cuniculi novem medallionibus Terra in centro, semen plantae compositae stellis caeruleis · plataforma-planta de energia com folha arrancada, livro do doutor com estrela azul e signos do zodíaco, chave do túnel com nove medalhões e a Terra no centro, semente de planta composta com estrelas azuis
