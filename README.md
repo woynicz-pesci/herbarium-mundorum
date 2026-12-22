@@ -20,6 +20,8 @@ Plantas e mapas de mundos para o jogo HTML5, fabricados no estilo do códice de 
 
 - `planta-010.webp` — decima planta composita, caule textili filorum caeruleo-viridium implexi temporis in helicem duplicem plexo inque arcus cuniculorum diviso, foliis medallionibus Terra aurea magna in centro, bacca rubra Martis infra ad dexteram, folio platformis avulso stellis caeruleis energiae erumpentibus, floribus rubris campaniformibus seminariisque aureis, filicibus spiralibus ripae flumineque caeruleo, radicibus textilibus seminibus aureis vestigiisque animalium eius quae mansit in luto aureo, signis zodiaci inter frondes ut lingua planetae · décima planta composta, caule tecido de fios azul-esverdeados do emaranhado do tempo trançado em hélice dupla e dividido em arcos de túneis, folhas-medalhões com a Terra dourada grande no centro, baga vermelha de Marte embaixo à direita, folha-plataforma arrancada com estrelas azuis de energia irrompendo, flores vermelhas em sino e vagens douradas, samambaias espirais de margem e rio azul, raízes tecidas com sementes douradas e pegadas dos animais da que ficou na lama dourada, signos do zodíaco entre as frondes como linguagem do planeta
 
+- `planta-011.webp` — undecima planta composita, radicibus cuniculum caeruleum formantibus, folio aureo energiae · décima primeira planta composta, raízes formando o túnel azul, folha dourada de energia
+
 ## Mappae · Mapas
 - `mapa-mundos-001.webp` — novem medalliones, Terra in centro · nove medalhões, Terra no centro
 - `mapa-mundos-002.webp` — novem mundi, Terra in centro, Mars ruber infra ad dexteram, tres operatrices cum globo energiae atemporalis · nove mundos, Terra no centro, Marte vermelho embaixo à direita, três operadoras com a bola de energia atemporal
