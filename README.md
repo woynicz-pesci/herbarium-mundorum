@@ -1,7 +1,6 @@
 # Herbarium Mundorum · Herbário dos Mundos
 
-*Plantae et teste
-Mappae mundorum ad ludum HTML5, in modo codicis Woynicz fabricatae, hora post horam.*
+*Plantae et Mappae mundorum ad ludum HTML5, in modo codicis Woynicz fabricatae, hora post horam.*
 Plantas e mapas de mundos para o jogo HTML5, fabricados no estilo do códice de Voynich, de hora em hora.
 
 ## Plantae · Plantas
