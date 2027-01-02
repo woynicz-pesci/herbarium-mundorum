@@ -608,5 +608,9 @@ Plantas e mapas de mundos para o jogo HTML5, fabricados no estilo do códice de 
 
 - `item-054.webp` — Clavis cuniculi caerulei, novem stellis signata, fronde filicis dentata · Chave do túnel azul, marcada com nove estrelas, com dente em folha de samambaia — sprite em fundo liso removível
 
+- `item-055.webp` — anulus aureus imperii operatricum novem mundorum, cruce stellaque caerulea energiae coronatus, novem medallionibus aureis arcubus cuniculorum caeruleo-viridium iunctis, Terra magna viridi caeruleaque in centro, gemma rubra Martis infra ad dexteram, fascia aurea signis zodiaci ut lingua planetae sculpta, lapide oblongo punctato filis caeruleo-viridibus implexi temporis circumdato, folio avulso viridi lucente energiam generante filo tenui pendente, floribus rubris campaniformibus seminibusque aureis ad basim, figura sola in fundo plano magenta ad ludum secanda · anel dourado de comando das operadoras dos nove mundos, coroado com cruz e estrela azul de energia, nove medalhões dourados ligados por arcos azul-esverdeados de túneis, Terra grande verde e azul no centro, gema vermelha de Marte embaixo à direita, faixa dourada esculpida com signos do zodíaco como linguagem do planeta, pedra oblonga com pontos envolta em fios azul-esverdeados do emaranhado do tempo, folha arrancada verde brilhante gerando energia pendurada por fio fino, flores vermelhas em sino e sementes douradas na base, figura isolada em fundo liso magenta para recorte no jogo
+
 *Novem mundi. Triginta dies. Tres claves. Et una quae mansit.*
-Nove mundos. Trinta dias. Três chaves. E uma que ficou.
+*Nove mundos. Trinta dias. Três chaves. E uma que permaneceu.*
+
+
